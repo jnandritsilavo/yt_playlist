@@ -161,5 +161,4 @@ and the copyright law of your jurisdiction. You are responsible for how you use 
 
 ## License
 
-Choose a license for your repository (MIT is a common default) and add it here
-along with a `LICENSE` file.
+Released under the MIT License. See [LICENSE](LICENSE).
