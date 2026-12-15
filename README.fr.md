@@ -160,5 +160,4 @@ droit d'auteur de votre pays. Vous êtes responsable de l'usage que vous en fait
 
 ## Licence
 
-Choisissez une licence pour votre dépôt (MIT est un choix courant) et indiquez-la ici,
-avec un fichier `LICENSE`.
+Publié sous licence MIT. Voir le fichier [LICENSE](LICENSE).
